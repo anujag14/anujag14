@@ -1,94 +1,80 @@
-<div align="center">
+<h1 align="center">Hi, I'm Anuja Gaikwad 👋</h1>
+<h3 align="center">Machine Learning Engineer · Data Scientist · Graph ML & Healthcare AI</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=2EA3F7&center=true&vCenter=true&width=650&lines=Data+Analyst+%7C+MSc+Data+Science+Graduate;Turning+raw+data+into+actionable+insights;Open+to+Data+Analyst+roles+in+the+UK" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=anujag14&label=Profile%20Views&color=2ea3f7&style=flat" alt="Profile Views" />
-
-</div>
-
----
-
-## About Me
-
-I'm **Anuja Gaikwad**, an MSc Data Science graduate from **Coventry University** with a strong passion for turning raw data into actionable insights. My dissertation — **Protein-to-Protein Interaction Analysis for Cancer Prediction** — used graph-based machine learning to classify cancer-associated proteins with **~89% accuracy**. I'm actively seeking **Data Analyst / Data Scientist roles in the UK** and am fully eligible to work here.
-
-- MSc Data Science (Distinction) — Coventry University (2025)
-- Built 6 end-to-end data projects spanning healthcare, retail, education and public policy
-- Retail pricing pipeline analyzed 9M+ product listings across 5 UK supermarket chains
-- Cancer protein classifier achieved ~89% accuracy using network science + XGBoost
-- Fully eligible to work in the UK
+<p align="center">
+  <a href="https://linkedin.com/in/anujagaikwad"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:anujag1430@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-UK%20only-brightgreen?style=flat"/>
+  <img src="https://img.shields.io/badge/Right%20to%20Work-UK%20until%202027-blue?style=flat"/>
+</p>
 
 ---
 
-## Tech Stack
+### About Me
 
-**Data & Analytics**
+I build end-to-end ML systems — from raw messy data through feature engineering, model training, and production-ready outputs. My MSc dissertation applied **graph neural networks and XGBoost** to classify cancer-associated proteins from protein-protein interaction (PPI) networks, achieving **~89% accuracy (F1 = 0.83)**. I also work as an **AI Data Specialist at Mercor AI**, training and evaluating frontier language models.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+My work spans **biomedical ML, NLP, graph-based learning, and large-scale retail analytics** — always with a focus on interpretability (SHAP), real-world impact, and clean reproducible code.
+
+---
+
+### 🛠️ Tech Stack
 
 **ML & AI**
+`Python` `XGBoost` `Scikit-learn` `TensorFlow` `LSTM` `SHAP` `NLP` `PySpark` `Snowflake`
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-9B59B6?style=flat)
-![NetworkX](https://img.shields.io/badge/NetworkX-Graph_Analysis-blue?style=flat)
-![NLP](https://img.shields.io/badge/NLP-Text_Mining-green?style=flat)
+**Graph & Network Science**
+`NetworkX` `Graph Neural Networks` `GCN` `GraphSAGE` `Louvain Community Detection`
+
+**Data & Analytics**
+`SQL` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Tableau` `Power BI`
 
 **Dev & Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+`Git` `Google Colab` `Jupyter` `Streamlit` `Azure AI` `Microsoft Fabric`
 
 ---
 
-## GitHub Stats
+### 🚀 Featured Projects
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=anujag14&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-<img src="https://streak-stats.demolab.com?user=anujag14&theme=dark&hide_border=true" alt="GitHub Streak" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=anujag14&theme=darkhub&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-
-</div>
+| Project | Stack | Key Result |
+|---------|-------|-----------|
+| [🧬 Cancer Protein Classifier](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis) | Python · XGBoost · SHAP · NetworkX · NLP | **~89% accuracy, F1 = 0.83** · Graph-based ML on PPI networks · Disease module detection via Louvain |
+| [🛒 Retail Pricing Analytics](https://github.com/anujag14/Retail-pricing-analytics) | Python · SQL · Snowflake · XGBoost · Power BI | **9M+ listings** across 5 UK supermarkets · 70% mis-pricing identified · Live Streamlit app |
+| [💊 NHS Antidepressant Analysis](https://github.com/anujag14/antidepressants_prescription) | Python · Pandas · Seaborn | 4-year longitudinal analysis of NHS England prescribing data · Regional cost driver identification |
+| [📚 Personalised Learning Analysis](https://github.com/anujag14/Personalised_learning_analysis) | PySpark · Tableau · SMOTE · K-Means | Student dropout prediction with class imbalance handling · PCA clustering visualisation |
+| [🎓 Student Outcomes Prediction](https://github.com/anujag14/Prediction_of_student_outcomes) | Python · Scikit-learn · SVM · Random Forest | Dropout, learning style & engagement classification |
+| [🌍 Sustainable Travel Insights](https://github.com/anujag14/sustainable_travel) | R · Python · Regression | UK travel & carbon footprint analysis · DigData Challenge |
 
 ---
 
-## Featured Projects
+### 📚 Research & Publications
 
-| Project | Tech | Highlight |
-|---|---|---|
-| [Protein-to-Protein Interaction Analysis](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis) | Python, XGBoost, SHAP, NetworkX | ~89% accuracy predicting cancer proteins from PPI networks |
-| [Retail Pricing Analytics](https://github.com/anujag14/Retail-pricing-analytics) | Python, SQL, Snowflake, Power BI | 9M+ listings across 5 UK supermarkets — 70% mis-priced products found |
-| [NHS Antidepressant Prescription Analysis](https://github.com/anujag14/antidepressants_prescription) | Python, Pandas, Seaborn | 4-year trend analysis of NHS England prescribing data |
-| [Personalised Learning Analysis](https://github.com/anujag14/Personalised_learning_analysis) | PySpark, Tableau, SMOTE | Student engagement & dropout prediction with clustering |
-| [Student Outcomes Prediction](https://github.com/anujag14/Prediction_of_student_outcomes) | Python, Scikit-learn | Dropout, learning style & engagement classification |
-| [Sustainable Travel Insights](https://github.com/anujag14/sustainable_travel) | R, Python, Regression | UK travel & carbon footprint policy analysis (DigData Challenge) |
+**Graph-Based Machine Learning for Cancer Biomarker Discovery** *(in preparation)*
+> Applying XGBoost + SHAP on PPI networks to identify cancer-associated proteins. Key contributions: graph feature engineering (centrality, community detection), NLP enrichment of UniProt annotations, disease module visualisation. MSc Dissertation — Coventry University, 2025. Supervised by Dr. Babak Jamshidi.
 
 ---
 
-## Connect With Me
+### 🎓 Education & Certifications
 
-<div align="center">
+- **MSc Data Science (Distinction)** — Coventry University, 2024–2025
+- **BTech Electrical Engineering (Distinction)** — IIT India, 2019–2023
+- JP Morgan Software Engineering · Deloitte Data Analytics · Google Gen AI
+- Microsoft Azure AI Fundamentals · Microsoft Power BI · McKinsey Forward · CMI Level 7
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anuja_Gaikwad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuja-gaikwad)
-[![GitHub](https://img.shields.io/badge/GitHub-anujag14-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anujag14)
-[![Email](https://img.shields.io/badge/Email-anujag1430%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anujag1430@gmail.com)
-![Open to Work](https://img.shields.io/badge/Open_to_Work-Data_Analyst_Roles_UK-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
+---
 
-**Open to Data Analyst / Data Scientist roles in the UK — let's connect!**
+### 📊 GitHub Stats
 
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anujag14&show_icons=true&theme=default&hide_border=true&title_color=1A3A5C&icon_color=1A3A5C" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujag14&layout=compact&hide_border=true&title_color=1A3A5C" height="150"/>
+</p>
+
+---
+
+### 🤝 Let's Connect
+
+I'm open to **ML Engineer, Data Scientist, and Applied AI** roles in the UK (hybrid/remote). Right to work in the UK until November 2027 — no sponsorship needed.
+
+📧 anujag1430@gmail.com · [LinkedIn](https://linkedin.com/in/anujagaikwad) · Based in Coventry, UK
+
