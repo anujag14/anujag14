@@ -4,7 +4,7 @@
 
 ### ML Engineer · Data Scientist · Graph-Based ML · Healthcare AI · Network Science
 
-*I build end-to-end ML systems — from raw messy data to production-ready models and live dashboards.*
+*I build end-to-end ML systems, from raw messy data to production-ready models and live dashboards.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anujagaikwad)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anujag1430@gmail.com)
@@ -16,13 +16,13 @@
 
 ## 🧬 About Me
 
-I'm a data scientist and ML engineer with a deep specialisation in **graph-based machine learning and network science** — rooted in four years of Electrical Engineering at IIT Goa (power systems, control systems, signal processing) and sharpened through an **MSc Data Science (Distinction)** at Coventry University.
+I'm a data scientist and ML engineer with a deep specialisation in **graph-based machine learning and network science**, rooted in four years of Electrical Engineering at IIT Goa (power systems, control systems, signal processing) and sharpened through an **MSc Data Science (Distinction)** at Coventry University.
 
-My dissertation applied **XGBoost + SHAP on protein-protein interaction networks** to classify cancer-associated proteins — achieving **~89% accuracy (F1 = 0.83)**. I've also analysed **9M+ retail pricing records** across 5 UK supermarkets, trained agent-based social network simulations, and built longitudinal healthcare analytics on NHS data.
+My dissertation applied **XGBoost + SHAP on protein-protein interaction networks** to classify cancer-associated proteins, achieving **~89% accuracy (F1 = 0.83)**. I've also analysed **9M+ retail pricing records** across 5 UK supermarkets, trained agent-based social network simulations, and built longitudinal healthcare analytics on NHS data.
 
 Currently working as an **AI Data Specialist at Mercor AI** (training and evaluating frontier LLMs) and as a **Data & Insights Analyst** in higher education, building dashboards and student outcomes analytics.
 
-> *"I don't just run models — I understand why they work."*
+> *"I don't just run models. I understand why they work."*
 
 ---
 
@@ -64,7 +64,7 @@ Currently working as an **AI Data Specialist at Mercor AI** (training and evalua
 | [🛒 Retail Pricing Analytics](https://github.com/anujag14/Retail-pricing-analytics) | Python · SQL · Snowflake · XGBoost · Power BI | **9M+ listings** · 70% mis-pricing found · 5 UK supermarkets |
 | [💊 NHS Antidepressant Analysis](https://github.com/anujag14/antidepressants_prescription) | Python · Pandas · Seaborn | 85M+ prescription records · Regional cost driver identification |
 | [📚 Personalised Learning Analysis](https://github.com/anujag14/Personalised_learning_analysis) | PySpark · Tableau · SMOTE · K-Means | Student dropout prediction at scale |
-| [🎓 Student Outcomes Prediction](https://github.com/anujag14/Prediction_of_student_outcomes) | Python · Scikit-learn · SVM · Random Forest | Dropout, learning style & engagement classification |
+| [🎓 Student Outcomes Prediction](https://github.com/anujag14/Prediction_of_student_outcomes) | Python · Scikit-learn · SVM · Random Forest | Dropout, learning style and engagement classification |
 | [🌍 Sustainable Travel Insights](https://github.com/anujag14/sustainable_travel) | R · Python · Regression | Transport emissions analysis · DigData Challenge |
 
 ---
@@ -72,16 +72,20 @@ Currently working as an **AI Data Specialist at Mercor AI** (training and evalua
 ## 📚 Research
 
 **Graph-Based ML for Cancer Biomarker Discovery** *(in preparation, 2026)*
+
 > Applying XGBoost + SHAP on protein-protein interaction networks to identify cancer-associated proteins. Key contributions: graph feature engineering, NLP enrichment of UniProt annotations, Louvain community detection. MSc Dissertation, Coventry University. Supervised by Dr. Babak Jamshidi.
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education
 
-🏛️ **MSc Data Science (Distinction)** — Coventry University, 2024–2025
-🏛️ **BTech Electrical Engineering (Distinction)** — IIT Goa, 2019–2023
+🏛️ **MSc Data Science (Distinction)**
+Coventry University, 2024-2025
 
-🏅 Microsoft Azure AI · Power BI · Google Gen AI · McKinsey Forward · Deloitte Data Analytics · JP Morgan Software Engineering · CMI Level 7
+🏛️ **BTech Electrical Engineering (Distinction)**
+Indian Institute of Technology Goa, 2019-2023
+
+**Certifications:** Microsoft Azure AI · Power BI · Google Gen AI · McKinsey Forward · Deloitte Data Analytics · JP Morgan Software Engineering · CMI Level 7
 
 ---
 
@@ -104,4 +108,5 @@ Currently working as an **AI Data Specialist at Mercor AI** (training and evalua
 **📧 anujag1430@gmail.com · [LinkedIn](https://linkedin.com/in/anujagaikwad)**
 
 </div>
+
 
